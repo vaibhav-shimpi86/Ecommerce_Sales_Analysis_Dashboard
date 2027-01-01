@@ -19,7 +19,7 @@
 ## 📈Power BI Dashboard
 
 ## 💻Dashboard Preview
-![Ecommerce Sales Dashboard](Ecommerce Sales Analysis Dashboard.png)
+![Ecommerce Sales Dashboard](./Ecommerce Sales Analysis Dashboard.png)
 
 
 ## 💡Key Business insights
