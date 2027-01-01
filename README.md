@@ -1,34 +1,34 @@
-# 🛒Ecommerce Sales Analysis Dashboard 
+## 🛒Ecommerce Sales Analysis Dashboard 
 
-## 📌Project Overview
+### 📌Project Overview
 
-## 🎯Project Objectives
+### 🎯Project Objectives
 
-## 🛠Tools & Technologies
+### 🛠Tools & Technologies
 
-## 📂Dataset Information
+### 📂Dataset Information
 
-## 🧹Data Cleaning
+### 🧹Data Cleaning
 
-## 📊Data Analysis
+### 📊Data Analysis
 
-## 🗄SQL Queries
+### 🗄SQL Queries
 
-## 🐍Python Analysis
+### 🐍Python Analysis
 
-## 📈Power BI Dashboard
+### 📈Power BI Dashboard
 
-## 💻Dashboard Preview
+### 💻Dashboard Preview
 ![Ecommerce Sales Analysis Dashboard](https://github.com/vaibhav-shimpi86/Ecommerce_Sales_Analysis_Dashboard/blob/56686c87ecf6561b6f870c0ed571cd6f1d75586a/Ecommerce%20Sales%20Analysis%20Dashboard.png)
 
 
-## 💡Key Business insights
+### 💡Key Business insights
 
-## 🚀Business Recommendations
+### 🚀Business Recommendations
 
-## 📂Project Files
+### 📂Project Files
 
-## 👩‍💻Author 
+### 👩‍💻Author 
 
-## ✔Conclusion
+### ✔Conclusion
 
