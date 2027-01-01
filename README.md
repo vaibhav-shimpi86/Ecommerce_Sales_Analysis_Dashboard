@@ -1,6 +1,10 @@
 ## 🛒Ecommerce Sales Analysis Dashboard 
 
 ### 📌Project Overview
+Ecommerce Sales Analysis project analysis Order-level Sales data for the year 2025.
+The objective is to understand Sales and Profit Performance, Product and Category
+Contribution, Monthly Trends, Customer Locations, Payment preferences, and 
+Order Fulfilment Status.
 
 
 ### 🎯Project Objectives
