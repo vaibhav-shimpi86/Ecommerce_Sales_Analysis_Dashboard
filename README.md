@@ -28,14 +28,17 @@
 
 ### 📂Project Files
 
-#### Excel Dataset
+#### 📁Excel Dataset
 ![Download Unclean Excel File](Ecommerce_Unclean_Project.xlsx)
 
-#### Power BI Dashboard
+#### 📁Power BI Dashboard
 ![Download Power BI File](ecommerce.pbix)
 
-#### Cleaned Dataset
+#### 📁Cleaned Dataset
 ![View Clean CSV File](Clean_Ecommerce.csv)
+
+#### 📁Python PDF File
+![Download Python PDF File](ecommerce - Copy.pdf)
 
 
 ### 👩‍💻Author 
