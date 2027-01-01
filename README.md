@@ -1,16 +1,32 @@
-# Ecommerce_Sales_Analysis_Dashboard
+# 🛒Ecommerce Sales Analysis Dashboard 
 
-## Project Overview
+## 📌Project Overview
 
-## Tools & Technologies
+## 🎯Project Objectives
 
-## Business Objectives
+## 🛠Tools & Technologies
 
-## Key KPIs
+## 📂Dataset Information
 
-## Dashboard Features
+## 🧹Data Cleaning
 
-## Key Insights
+## 📊Data Analysis
 
-## Author
+## 🗄SQL Queries
+
+## 🐍Python Analysis
+
+## 📈Power BI Dashboard
+
+## 💻Dashboard Preview
+
+## 💡Key Business insights
+
+## 🚀Business Recommendations
+
+## 📂Project Files
+
+## 👩‍💻Author 
+
+## ✔Conclusion
 
