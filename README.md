@@ -41,8 +41,46 @@ Order Fulfilment Status.
 - Month, Year, Weekday derived from Order_Date
 
 ### 🧹Data Cleaning
+- Import Pandas and NumPy and load the Excel workbook.
+- Inspect he first records, dataset shape, data types and descriptive statistics.
+- Check missing values and duplicate records.
+- Find **11 duplicate rows** and remove them, leaving **513 rows**.
+- Replace text placeholders such as N/A, NULL, and blank strings with missing values.
+- Convert text columns to object type where required and remove leading/trailing spaces.
+- Standardise customer names, city and state using proper case.
+- Keep records whose email field contains @.
+- Convert order and delivery dates to datetime.
+- Convert quantity, unit price and discount to numeric values.
+- Remove records where quantity is zero or negative.
+- Fill missing discount with 0, missing phone with Unknown, and missing delivery date with order date.
+- Create Sales, Net_Amount, Profit, Month, Year and Weekday fields.
+- Export the prepared data as Clean_Ecommerce.csv
 
 ### 📊Data Analysis
+- Total number of records/orders in the cleaned table.
+- Total net sales.
+- Sales by product.
+- Sales by city.
+- Monthly sales.
+- Profit by product.
+- Number of orders by payment mode.
+- Cancelled order count.
+
+**Result shown in the python notebook**
+- Cleaned table rows      -  380
+- Total Net Amount        -  3515432.15
+- Cancelled orders        -  94
+- Highest sales product   -  Laptop
+- Laptop net sales        -  677183.00
+- Highest sales city      -  Pune
+- Pune net sales          -  825418.60
+- Highest listed month    -  May
+- May net sales           -  709917.05
+- Most-used payment Mode  -  Wallet (87 orders)
+  
+- Other product net sales: Chair 662832.80; Mouse 653062.75; Bottle 598722.10; Watch 498299.65; Shoes 425331.85.
+- Other city net sales: Bengaluru 766916.95; Lucknow 535283.35; Delhi 525510.00; Mumbai 474327.95; Jaipur 387975.30.
+- Payment-mode counts: Wallet 87, COD 86, NetBanking 85, UPI 68, Card 54.
 
 ### 🗄SQL Queries
 
