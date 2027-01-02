@@ -78,13 +78,60 @@ Order Fulfilment Status.
 - May net sales           -  709917.05
 - Most-used payment Mode  -  Wallet (87 orders)
   
-- Other product net sales: Chair 662832.80; Mouse 653062.75; Bottle 598722.10; Watch 498299.65; Shoes 425331.85.
-- Other city net sales: Bengaluru 766916.95; Lucknow 535283.35; Delhi 525510.00; Mumbai 474327.95; Jaipur 387975.30.
-- Payment-mode counts: Wallet 87, COD 86, NetBanking 85, UPI 68, Card 54.
+1. Other product net sales: Chair 662832.80; Mouse 653062.75; Bottle 598722.10; Watch 498299.65; Shoes 425331.85.
+2. Other city net sales: Bengaluru 766916.95; Lucknow 535283.35; Delhi 525510.00; Mumbai 474327.95; Jaipur 387975.30.
+3. Payment-mode counts: Wallet 87, COD 86, NetBanking 85, UPI 68, Card 54.
 
 ### 🗄SQL Queries
-
+1. **Total number of row/orders**
+- SELECT COUNT(*) AS total_orders FROM orders;
+2. **Total net sales**
+- SELECT SUM(Net_Amount)AS total_net_sales FROM orders;
+3. **Product-wise sales**
+- SELECT Product, SUM(Net_Amount)AS total_sales<br>
+  FROM orders<br>
+  GROUP BY Product<br>
+  ORDER BY total_sales DSEC;
+4. **City-wise sales**
+- SELECT City, SUM(Net_Amount)AS total_sales<br>
+  FROM orders<br>
+  GROUP BY City<br>
+  ORDER BY total_sales DESC;
+5. **Monthly sales**
+- SELECT Month, SUM(Net_Amount)AS total_sales<br>
+  FROM orders<br>
+  GROUP BY Month<br>
+  ORDER BY total_sales DESC;
+6. **Payment-mode distribution**
+- SELECT Payment_Mode,COUNT(*)AS total_orders<br>
+  FROM orders<br>
+  GROUP BY Payment_Mode<br>
+  ORDR BY total_orders DESC;
+7. **Cancelled orders**
+- SELECT COUNT(*)AS cancelled_orders<br>
+  FROM orders<br>
+  WHERE Order_Status = 'Cancelled';
+8. **Order-status summary**
+- SELECT Order_Status,COUNT(*)AS order_count<br>
+  FROM orders<br>
+  GROUP BY Order_Status<br>
+  ORDER BY order_count DESC;
+  
 ### 🐍Python Analysis
+**Python libraries used: pandas, numpy, openpyxl, sqlalchemy, pymysql, and python-dotenv.
+- Loads the Excel file into a Pandas DataFrame.
+- Checks structure, null values, duplicates and descriptive statistics.
+- Cleans and standardises columns.
+- Calculates Sales, Net_Amount and Profit.
+- Extracts month, year and weekday from the order date.
+- Group data to find product, city, month and payment-mode performance.
+- Connect to MySQL using SQLAlchemy and reads the orders table into Pandas.
+1. **df["Sales"] = df["Qty"] * df["Unit_Price]**
+2. **df["Net_Amount"] = df["Sales"] - (df["Sales"] * df["Discont"] / 100)**
+3. **df["Profit"] = df["Net_Amount"] * 0.20**
+4. **df["Month"] = df["Order_Date"].dt.month_name()**
+5. **df["Year"] = df["Order_Date"].dt.year**
+5. **df["Weekday"] = df["Order_Date"].dt.day_name()**
 
 ### 📈Power BI Dashboard
 
